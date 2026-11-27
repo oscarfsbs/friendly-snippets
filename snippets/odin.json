@@ -39,7 +39,7 @@
         "prefix": ["struct"],
         "body": [
             "$1 :: struct {",
-            "",
+            "\t$0",
             "}"
         ]
     },
